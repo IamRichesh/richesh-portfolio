@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { InstagramLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react/ssr";
+import { LinkedinLogo, XLogo } from "@phosphor-icons/react/ssr";
 import { navItems, person, socials } from "@/content/profile";
 
 const machineLinks = [
@@ -8,7 +8,7 @@ const machineLinks = [
   { href: "/robots.txt", label: "robots.txt" },
 ];
 
-const socialIcons = { LinkedIn: LinkedinLogo, X: XLogo, Instagram: InstagramLogo };
+const socialIcons = { LinkedIn: LinkedinLogo, X: XLogo };
 
 export function SiteFooter() {
   return (

@@ -43,11 +43,6 @@ export const socials = [
     handle: "@IamRichesh",
     href: "https://x.com/IamRichesh",
   },
-  {
-    label: "Instagram",
-    handle: "@richesh_arya",
-    href: "https://www.instagram.com/richesh_arya/",
-  },
 ] as const;
 
 export const xHandle = "@IamRichesh";
