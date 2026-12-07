@@ -7,6 +7,7 @@ import {
   navItems,
   person,
   projects,
+  social,
   socials,
   focus,
   targetRoles,
@@ -52,7 +53,8 @@ ${targetRoles.map((r) => `- ${r}`).join("\n")}
 ## Contact
 
 Email: ${contactEmail}
-LinkedIn: ${socials[0].href}
+LinkedIn: ${social("LinkedIn").href}
+X: ${social("X").href}
 
 ## Certifications
 

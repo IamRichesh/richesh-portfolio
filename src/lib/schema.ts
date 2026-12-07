@@ -7,6 +7,7 @@ import {
   knowsAbout,
   person,
   projects,
+  social,
   socials,
 } from "@/content/profile";
 
@@ -122,7 +123,7 @@ export function contactGraph() {
       name: person.name,
       contactPoint: [
         { "@type": "ContactPoint", contactType: "professional enquiries", email: contactEmail },
-        { "@type": "ContactPoint", contactType: "professional enquiries", url: socials[0].href },
+        { "@type": "ContactPoint", contactType: "professional enquiries", url: social("LinkedIn").href },
       ],
     },
   };

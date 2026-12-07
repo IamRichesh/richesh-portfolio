@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { GraduationCap } from "@phosphor-icons/react/ssr";
-import { experience, focus, person, socials } from "@/content/profile";
+import { experience, focus, person, social } from "@/content/profile";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Closing } from "@/components/ui/Closing";
 import { PageIntro } from "@/components/ui/PageIntro";
@@ -60,7 +60,7 @@ export default function AboutPage() {
             response ownership, and now building.
           </p>
           <div className="reveal mt-8 flex flex-wrap gap-3">
-            <ArrowLink href={socials[0].href} external variant="ghost">
+            <ArrowLink href={social("LinkedIn").href} external variant="ghost">
               Full profile on LinkedIn
             </ArrowLink>
             <ArrowLink href="/resume.pdf" external variant="ghost">

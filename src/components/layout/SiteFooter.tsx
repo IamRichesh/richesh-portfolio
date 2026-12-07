@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { InstagramLogo, LinkedinLogo } from "@phosphor-icons/react/ssr";
+import { InstagramLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react/ssr";
 import { navItems, person, socials } from "@/content/profile";
 
 const machineLinks = [
@@ -8,7 +8,7 @@ const machineLinks = [
   { href: "/robots.txt", label: "robots.txt" },
 ];
 
-const socialIcons = { LinkedIn: LinkedinLogo, Instagram: InstagramLogo };
+const socialIcons = { LinkedIn: LinkedinLogo, X: XLogo, Instagram: InstagramLogo };
 
 export function SiteFooter() {
   return (
@@ -36,7 +36,7 @@ export function SiteFooter() {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer me"
-                  aria-label={s.label}
+                  aria-label={s.label === "X" ? "X (Twitter)" : s.label}
                   className="grid size-11 place-items-center rounded-full border border-line text-paper/80 transition-colors duration-200 hover:border-signal/60 hover:text-signal"
                 >
                   <Icon size={18} aria-hidden="true" />

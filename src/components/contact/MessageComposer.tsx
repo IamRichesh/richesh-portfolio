@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Check, Copy, LinkedinLogo, WarningCircle } from "@phosphor-icons/react";
-import { socials } from "@/content/profile";
+import { social } from "@/content/profile";
 
 const topics = [
   "Security operations",
@@ -15,7 +15,7 @@ const topics = [
   "AI security",
 ];
 
-const linkedin = socials[0].href;
+const linkedin = social("LinkedIn").href;
 const ease = [0.23, 1, 0.32, 1] as const;
 
 type Errors = Partial<Record<"name" | "message", string>>;

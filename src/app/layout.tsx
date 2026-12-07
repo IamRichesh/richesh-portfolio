@@ -4,7 +4,7 @@ import { BackgroundScene } from "@/components/scene/BackgroundScene";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SpotlightRoot } from "@/components/ui/SpotlightRoot";
-import { SITE_URL, knowsAbout, person } from "@/content/profile";
+import { SITE_URL, knowsAbout, person, xHandle } from "@/content/profile";
 import { siteGraph, toJsonLd } from "@/lib/schema";
 import "./globals.css";
 
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: "/",
     locale: "en_IN",
   },
-  twitter: { card: "summary_large_image", title, description: person.summary },
+  twitter: { card: "summary_large_image", site: xHandle, creator: xHandle, title, description: person.summary },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 

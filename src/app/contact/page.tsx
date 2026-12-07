@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, EnvelopeSimple, InstagramLogo, LinkedinLogo } from "@phosphor-icons/react/ssr";
-import { contactEmail, socials } from "@/content/profile";
+import { ArrowUpRight, EnvelopeSimple, InstagramLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react/ssr";
+import { contactEmail, social } from "@/content/profile";
 import { contactGraph, toJsonLd } from "@/lib/schema";
 import { PageIntro } from "@/components/ui/PageIntro";
 import { MessageComposer } from "@/components/contact/MessageComposer";
@@ -14,9 +14,10 @@ export const metadata: Metadata = {
 };
 
 const channels = [
-  { label: "LinkedIn", handle: socials[0].handle, href: socials[0].href, Icon: LinkedinLogo, note: "Best for professional conversations", external: true },
+  { label: "LinkedIn", handle: social("LinkedIn").handle, href: social("LinkedIn").href, Icon: LinkedinLogo, note: "Best for professional conversations", external: true },
   { label: "Email", handle: contactEmail, href: `mailto:${contactEmail}`, Icon: EnvelopeSimple, note: "Direct and to the point", external: false },
-  { label: "Instagram", handle: socials[1].handle, href: socials[1].href, Icon: InstagramLogo, note: "Everything else", external: true },
+  { label: "X", handle: social("X").handle, href: social("X").href, Icon: XLogo, note: "Builds, AI security notes and technical work", external: true },
+  { label: "Instagram", handle: social("Instagram").handle, href: social("Instagram").href, Icon: InstagramLogo, note: "Everything else", external: true },
 ];
 
 export default function ContactPage() {

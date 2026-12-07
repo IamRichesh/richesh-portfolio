@@ -39,11 +39,23 @@ export const socials = [
     href: "https://www.linkedin.com/in/richeshkumaryadav/",
   },
   {
+    label: "X",
+    handle: "@IamRichesh",
+    href: "https://x.com/IamRichesh",
+  },
+  {
     label: "Instagram",
     handle: "@richesh_arya",
     href: "https://www.instagram.com/richesh_arya/",
   },
 ] as const;
+
+export const xHandle = "@IamRichesh";
+
+/** Look up a social link by its label, so reordering the list never breaks a page. */
+export function social(label: (typeof socials)[number]["label"]) {
+  return socials.find((s) => s.label === label)!;
+}
 
 /** Roles worth a conversation now, ordered by how directly they build on current SOC experience. */
 export const targetRoles = [
